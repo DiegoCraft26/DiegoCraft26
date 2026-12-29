@@ -16,4 +16,4 @@ Software developer in Monterrey, Mexico. I build C/FFI tooling and Linux utiliti
 
 ## Links
 
-[omegaUp](https://omegaup.com/profile/DiegoCraft26) · [PyPI (`blood-bindgen`)](https://pypi.org/project/blood-bindgen/)
+[omegaUp](https://omegaup.com/profile/DiegoCraft26) · [blood-bindgen on PyPI](https://pypi.org/project/blood-bindgen/) · [LinkedIn](https://www.linkedin.com/in/diegoalejandro26/)
