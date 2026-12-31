@@ -1,19 +1,22 @@
 # Diego Alejandro Moreno
 
-Software developer in Monterrey, Mexico. I build C/FFI tooling and Linux utilities, and contribute bug fixes and security reports to open-source projects.
+I write developer tools in Python and fix bugs in open source projects. I live in Monterrey, Mexico (UTC-6) and speak Spanish and English (C1).
 
 ## Projects
 
-- **[blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen)** — Generates [Blood](https://github.com/anomalyco/blood) bindings from C headers and verifies ABI compatibility against C using clang. Available on [PyPI](https://pypi.org/project/blood-bindgen/) and as a GitHub Action.
-- **[abrams-coach](https://github.com/DiegoCraft26/abrams-coach)** — Second-monitor coach for Deadlock on Linux/Wayland. Reads HUD state with OCR and writes post-game notes (no memory reading or injection).
+- [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) writes [Blood](https://github.com/anomalyco/blood) bindings from a C header, and checks bindings written by hand against the C header. It is on [PyPI](https://pypi.org/project/blood-bindgen/) and runs as a GitHub Action.
+- [abrams-coach](https://github.com/DiegoCraft26/abrams-coach) is a second-monitor coach for the game Deadlock. It reads the screen with OCR and suggests what to buy next. It runs on Linux with KDE, and there is a Windows preview.
+- [rep-check](https://github.com/DiegoCraft26/rep-check) compares Mexican CFDI 4.0 invoices with their payment complements. It runs [in the browser](https://diegocraft26.github.io/rep-check/) and does not upload the files.
 
-## Selected Upstream Work
+## Merged fixes
 
-- **Security advisory — [GHSA-5f9m-fpwp-f43x](https://github.com/omegaup/omegaup/security/advisories/GHSA-5f9m-fpwp-f43x)** (High, `omegaup/omegaup`, Nov 2026)  
-  Identified an IDOR vulnerability allowing an identity creator to change another account's password and take over the account.
-- **omegaUp** — Member of [`omegaup`](https://github.com/omegaup). Merged fixes across identity handling, localization, and production Terraform: [`omegaup#10519`](https://github.com/omegaup/omegaup/pull/10519), [`#10499`](https://github.com/omegaup/omegaup/pull/10499), [`#10498`](https://github.com/omegaup/omegaup/pull/10498), [`#10496`](https://github.com/omegaup/omegaup/pull/10496), [`#10495`](https://github.com/omegaup/omegaup/pull/10495), and [`prod#83`](https://github.com/omegaup/prod/pull/83).
-- **ABI/FFI bug fixes** — Found real C binding mismatches in public Blood projects using `blood-bindgen check` and submitted patches upstream; merged in [`sudu#2`](https://github.com/Bernardxu123/sudu/pull/2), [`sudu#4`](https://github.com/Bernardxu123/sudu/pull/4), and [`bloodmagic#4`](https://github.com/voidfab/bloodmagic/pull/4).
+- pandas: a segfault in `resample` when a column is named `_cache` ([#73222](https://github.com/pandas-dev/pandas/pull/73222)).
+- Wand: wrong `ctypes` types in the ImageMagick bindings, which made `viewbox()` write wrong numbers ([#693](https://github.com/emcconville/wand/pull/693)).
+- sherpa-onnx-blood: a crash in source separation that I found with blood-bindgen ([#1](https://github.com/sankity/sherpa-onnx-blood/pull/1)).
+- omegaUp: a high severity bug that let an identity creator change the password of any account. I reported it and wrote the fix ([advisory](https://github.com/omegaup/omegaup/security/advisories/GHSA-5f9m-fpwp-f43x), [commit](https://github.com/omegaup/omegaup/commit/ed9bf3144d17c997d778fbc41b93acc490b1fa38)).
 
-## Links
+## Background
 
-[omegaUp](https://omegaup.com/profile/DiegoCraft26) · [blood-bindgen on PyPI](https://pypi.org/project/blood-bindgen/) · [LinkedIn](https://www.linkedin.com/in/diegoalejandro26/)
+I use coding agents every day and review what they produce. I have not held a formal developer job.
+
+I study philosophy online. Before this I did bilingual phone and chat support at Teleperformance (June to October 2022), trained polling station officials for the Nuevo León electoral institute, IEEPC (2024), and ran a computer sales and repair business (2020 to 2021).
